@@ -1,0 +1,6 @@
+## local.properties — DO NOT commit this file to git
+## Add your Google Maps API key below
+
+# Get your key from: https://console.cloud.google.com
+# Enable "Maps SDK for Android" then create an API key
+MAPS_API_KEY=YOUR_MAPS_API_KEY_HERE

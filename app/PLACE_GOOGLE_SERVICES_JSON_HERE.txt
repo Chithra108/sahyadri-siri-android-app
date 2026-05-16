@@ -1,0 +1,10 @@
+REPLACE THIS FILE WITH YOUR google-services.json FROM FIREBASE CONSOLE.
+
+Steps:
+1. Go to https://console.firebase.google.com
+2. Open your project "Sahyadri-Siri" (project id: evocative-tube-490611-g3)
+3. Click ⚙ Settings → Project Settings
+4. Under "Your apps", find the Android app (package: com.sahyadrisiri.app)
+   - If not listed, click "+ Add app" → Android → enter com.sahyadrisiri.app
+5. Click "Download google-services.json"
+6. Delete this file and place google-services.json here instead
